@@ -1,0 +1,10 @@
+countable per map {'banc': 0, 'fafb': 27, 'male': 19} | all three 0
+primary inputs:
+ Empty DataFrame
+Columns: [within, between, excess, corr]
+Index: []
+all countable per map:
+       within  between  excess   corr
+map                                 
+fafb   0.979    0.919   0.060  0.876
+male   0.989    0.984   0.005  0.998

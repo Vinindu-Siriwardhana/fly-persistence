@@ -1,0 +1,11 @@
+
+removed|tire_match: countable in all three maps 0
+
+removed|tire_std: countable in all three maps 0
+
+removed|flipped: countable in all three maps 4
+  fafb n 4 within 0.99 / 1.00, between 0.99 | excess 0.007 [0.000, 0.020] | max input 0.03 | spike ratio median 0.89, within 1.5x 100%
+  banc n 4 within 0.97 / 0.98, between 0.92 | excess 0.051 [0.006, 0.104] | max input 0.13 | spike ratio median 0.92, within 1.5x 100%
+  male n 4 within 1.00 / 0.99, between 0.94 | excess 0.052 [0.000, 0.119] | max input 0.16 | spike ratio median 0.97, within 1.5x 100%
+
+flipped|tire_match: countable in all three maps 0

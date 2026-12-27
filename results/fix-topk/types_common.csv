@@ -1,0 +1,207 @@
+type,what,where,shared
+ORN_DA1,repeat,fafb,0.9499999999999998
+ORN_DA1,"other side, same brain",fafb,0.75
+ORN_DA1,repeat,fafb,1.0
+ORN_DA1,"other side, same brain",fafb,0.75
+ORN_DA1,repeat,fafb,1.0
+ORN_DA1,"other side, same brain",fafb,0.75
+ORN_DA1,"other fix, same brain",fafb removed/flipped,0.9499999999999998
+ORN_DA1,"other fix, same brain",fafb removed/tire_match,0.9
+ORN_DA1,"other fix, same brain",fafb flipped/tire_match,0.85
+ORN_DA1,repeat,male,0.9499999999999998
+ORN_DA1,"other side, same brain",male,0.55
+ORN_DA1,repeat,male,0.9499999999999998
+ORN_DA1,"other side, same brain",male,0.5
+ORN_DA1,repeat,male,0.9499999999999998
+ORN_DA1,"other side, same brain",male,0.55
+ORN_DA1,"other fix, same brain",male removed/flipped,0.8
+ORN_DA1,"other fix, same brain",male removed/tire_match,1.0
+ORN_DA1,"other fix, same brain",male flipped/tire_match,0.8
+ORN_DA1,"other map, same fix",fafb/male,0.55
+ORN_DA1,"other map, same fix",fafb/male,0.55
+ORN_DA1,"other map, same fix",fafb/male,0.5999999999999999
+ORN_DA2,repeat,fafb,0.9499999999999998
+ORN_DA2,"other side, same brain",fafb,0.75
+ORN_DC2,repeat,fafb,0.9
+ORN_DC2,"other side, same brain",fafb,0.5349999999999999
+ORN_DC3,repeat,fafb,0.9
+ORN_DC3,"other side, same brain",fafb,0.5999999999999999
+ORN_DC4,repeat,fafb,1.0
+ORN_DC4,"other side, same brain",fafb,0.8
+ORN_DC4,repeat,fafb,1.0
+ORN_DC4,"other side, same brain",fafb,0.8
+ORN_DC4,repeat,fafb,1.0
+ORN_DC4,"other side, same brain",fafb,0.8
+ORN_DC4,"other fix, same brain",fafb removed/flipped,1.0
+ORN_DC4,"other fix, same brain",fafb removed/tire_match,1.0
+ORN_DC4,"other fix, same brain",fafb flipped/tire_match,1.0
+ORN_DL2v,repeat,fafb,0.9499999999999998
+ORN_DL2v,"other side, same brain",fafb,0.8
+ORN_DL2v,repeat,fafb,0.9499999999999998
+ORN_DL2v,"other side, same brain",fafb,0.8
+ORN_DL2v,"other fix, same brain",fafb removed/tire_match,0.985
+ORN_DL2v,repeat,male,1.0
+ORN_DL2v,"other side, same brain",male,0.75
+ORN_DM2,repeat,fafb,1.0
+ORN_DM2,"other side, same brain",fafb,0.5999999999999999
+ORN_DM2,repeat,fafb,1.0
+ORN_DM2,"other side, same brain",fafb,0.5999999999999999
+ORN_DM2,repeat,fafb,0.9499999999999998
+ORN_DM2,"other side, same brain",fafb,0.5999999999999999
+ORN_DM2,"other fix, same brain",fafb removed/flipped,1.0
+ORN_DM2,"other fix, same brain",fafb removed/tire_match,1.0
+ORN_DM2,"other fix, same brain",fafb flipped/tire_match,1.0
+ORN_DM4,repeat,fafb,1.0
+ORN_DM4,"other side, same brain",fafb,0.75
+ORN_DM4,repeat,fafb,0.9499999999999998
+ORN_DM4,"other side, same brain",fafb,0.75
+ORN_DM4,repeat,fafb,0.9499999999999998
+ORN_DM4,"other side, same brain",fafb,0.75
+ORN_DM4,"other fix, same brain",fafb removed/flipped,0.9499999999999998
+ORN_DM4,"other fix, same brain",fafb removed/tire_match,0.9499999999999998
+ORN_DM4,"other fix, same brain",fafb flipped/tire_match,0.9499999999999998
+ORN_DM6,repeat,fafb,1.0
+ORN_DM6,"other side, same brain",fafb,0.8150000000000001
+ORN_DP1l,repeat,fafb,1.0
+ORN_DP1l,"other side, same brain",fafb,0.6500000000000001
+ORN_DP1l,repeat,fafb,1.0
+ORN_DP1l,"other side, same brain",fafb,0.75
+ORN_DP1l,repeat,fafb,1.0
+ORN_DP1l,"other side, same brain",fafb,0.6500000000000001
+ORN_DP1l,"other fix, same brain",fafb removed/flipped,0.75
+ORN_DP1l,"other fix, same brain",fafb removed/tire_match,1.0
+ORN_DP1l,"other fix, same brain",fafb flipped/tire_match,0.75
+ORN_DP1l,repeat,male,1.0
+ORN_DP1l,"other map, same fix",fafb/male,0.35
+ORN_DP1m,repeat,fafb,1.0
+ORN_DP1m,"other side, same brain",fafb,0.7
+ORN_DP1m,repeat,fafb,1.0
+ORN_DP1m,"other side, same brain",fafb,0.75
+ORN_DP1m,repeat,fafb,1.0
+ORN_DP1m,"other side, same brain",fafb,0.7
+ORN_DP1m,"other fix, same brain",fafb removed/flipped,1.0
+ORN_DP1m,"other fix, same brain",fafb removed/tire_match,1.0
+ORN_DP1m,"other fix, same brain",fafb flipped/tire_match,1.0
+ORN_DP1m,repeat,male,1.0
+ORN_DP1m,"other side, same brain",male,0.9499999999999998
+ORN_DP1m,repeat,male,1.0
+ORN_DP1m,"other side, same brain",male,0.8
+ORN_DP1m,repeat,male,1.0
+ORN_DP1m,"other side, same brain",male,0.915
+ORN_DP1m,"other fix, same brain",male removed/flipped,0.9
+ORN_DP1m,"other fix, same brain",male removed/tire_match,1.0
+ORN_DP1m,"other fix, same brain",male flipped/tire_match,0.9
+ORN_DP1m,"other map, same fix",fafb/male,0.7
+ORN_DP1m,"other map, same fix",fafb/male,0.75
+ORN_DP1m,"other map, same fix",fafb/male,0.7
+ORN_VA2,repeat,fafb,0.9499999999999998
+ORN_VA2,"other side, same brain",fafb,0.8
+ORN_VA2,repeat,fafb,1.0
+ORN_VA2,"other side, same brain",fafb,0.8
+ORN_VA2,repeat,fafb,0.9499999999999998
+ORN_VA2,"other side, same brain",fafb,0.8
+ORN_VA2,"other fix, same brain",fafb removed/flipped,0.9499999999999998
+ORN_VA2,"other fix, same brain",fafb removed/tire_match,0.9499999999999998
+ORN_VA2,"other fix, same brain",fafb flipped/tire_match,0.9499999999999998
+ORN_VA6,repeat,fafb,1.0
+ORN_VA6,"other side, same brain",fafb,0.6500000000000001
+ORN_VA6,repeat,fafb,0.9499999999999998
+ORN_VA6,"other side, same brain",fafb,0.75
+ORN_VA6,"other fix, same brain",fafb removed/tire_match,0.75
+ORN_VA7m,repeat,fafb,0.9
+ORN_VA7m,"other side, same brain",fafb,0.75
+ORN_VC2,repeat,fafb,0.9499999999999998
+ORN_VC3,repeat,fafb,0.9499999999999998
+ORN_VC3,"other side, same brain",fafb,0.85
+ORN_VC3,repeat,fafb,0.9
+ORN_VC3,"other side, same brain",fafb,0.75
+ORN_VC3,repeat,fafb,0.9499999999999998
+ORN_VC3,"other side, same brain",fafb,0.8
+ORN_VC3,"other fix, same brain",fafb removed/flipped,0.9499999999999998
+ORN_VC3,"other fix, same brain",fafb removed/tire_match,1.0
+ORN_VC3,"other fix, same brain",fafb flipped/tire_match,0.9499999999999998
+ORN_VC5,repeat,fafb,1.0
+ORN_VC5,"other side, same brain",fafb,0.55
+ORN_VC5,repeat,fafb,0.9499999999999998
+ORN_VC5,"other side, same brain",fafb,0.45
+ORN_VC5,"other fix, same brain",fafb removed/flipped,0.9
+ORN_VC5,"other fix, same brain",fafb removed/tire_match,0.8
+ORN_VC5,"other fix, same brain",fafb flipped/tire_match,0.75
+ORN_VC5,repeat,banc,0.9499999999999998
+ORN_VC5,"other side, same brain",banc,0.45
+ORN_VC5,repeat,banc,0.9499999999999998
+ORN_VC5,"other side, same brain",banc,0.45
+ORN_VC5,"other fix, same brain",banc removed/flipped,1.0
+ORN_VC5,"other map, same fix",fafb/banc,0.55
+ORN_VC5,"other map, same fix",fafb/banc,0.55
+ORN_VL2a,repeat,fafb,0.9499999999999998
+ORN_VL2a,"other side, same brain",fafb,0.75
+ORN_VL2a,repeat,fafb,1.0
+ORN_VL2a,"other side, same brain",fafb,0.85
+ORN_VL2a,repeat,fafb,1.0
+ORN_VL2a,"other side, same brain",fafb,0.75
+ORN_VL2a,"other fix, same brain",fafb removed/flipped,0.25
+ORN_VL2a,"other fix, same brain",fafb removed/tire_match,0.9499999999999998
+ORN_VL2a,"other fix, same brain",fafb flipped/tire_match,0.25
+ORN_VL2a,repeat,male,0.9499999999999998
+ORN_VL2a,repeat,male,1.0
+ORN_VL2a,"other fix, same brain",male removed/tire_match,1.0
+ORN_VL2a,"other map, same fix",fafb/male,0.25
+ORN_VL2a,"other map, same fix",fafb/male,0.25
+ORN_VL2p,repeat,fafb,1.0
+ORN_VL2p,"other side, same brain",fafb,0.5999999999999999
+ORN_VL2p,repeat,fafb,1.0
+ORN_VL2p,"other side, same brain",fafb,0.6500000000000001
+ORN_VL2p,repeat,fafb,0.9499999999999998
+ORN_VL2p,"other side, same brain",fafb,0.5999999999999999
+ORN_VL2p,"other fix, same brain",fafb removed/flipped,0.5
+ORN_VL2p,"other fix, same brain",fafb removed/tire_match,1.0
+ORN_VL2p,"other fix, same brain",fafb flipped/tire_match,0.5
+ORN_VM1,repeat,fafb,1.0
+ORN_VM1,repeat,fafb,1.0
+ORN_VM1,"other side, same brain",fafb,0.45
+ORN_VM1,"other fix, same brain",fafb removed/tire_match,0.75
+ORN_VM1,repeat,banc,0.9799999999999999
+ORN_VM1,"other side, same brain",banc,0.45
+ORN_VM1,repeat,banc,0.9499999999999998
+ORN_VM1,"other side, same brain",banc,0.5
+ORN_VM1,"other fix, same brain",banc removed/flipped,0.9099999999999999
+ORN_VM1,"other map, same fix",fafb/banc,0.5
+ORN_VM3,repeat,fafb,0.9499999999999998
+ORN_VM3,"other side, same brain",fafb,0.75
+ORN_VM6m,repeat,fafb,0.9
+ORN_VM6m,repeat,fafb,0.9
+ORN_VM6m,"other side, same brain",fafb,0.7
+ORN_VM6m,"other fix, same brain",fafb removed/tire_match,0.1
+ORN_VM6m,repeat,banc,1.0
+ORN_VM6m,"other side, same brain",banc,0.55
+ORN_VM6m,"other map, same fix",fafb/banc,0.45
+ORN_VM6v,repeat,fafb,0.9499999999999998
+ORN_VM6v,"other side, same brain",fafb,0.7
+ORN_VM6v,repeat,fafb,1.0
+ORN_VM6v,"other side, same brain",fafb,0.6500000000000001
+ORN_VM6v,repeat,fafb,0.9499999999999998
+ORN_VM6v,"other side, same brain",fafb,0.75
+ORN_VM6v,"other fix, same brain",fafb removed/flipped,0.9499999999999998
+ORN_VM6v,"other fix, same brain",fafb removed/tire_match,0.9499999999999998
+ORN_VM6v,"other fix, same brain",fafb flipped/tire_match,0.9499999999999998
+ORN_VM6v,repeat,male,1.0
+ORN_VM6v,"other side, same brain",male,0.75
+ORN_VM6v,repeat,male,1.0
+ORN_VM6v,"other side, same brain",male,0.79
+ORN_VM6v,repeat,male,1.0
+ORN_VM6v,"other side, same brain",male,0.77
+ORN_VM6v,"other fix, same brain",male removed/flipped,1.0
+ORN_VM6v,"other fix, same brain",male removed/tire_match,1.0
+ORN_VM6v,"other fix, same brain",male flipped/tire_match,1.0
+ORN_VM6v,"other map, same fix",fafb/male,0.5
+ORN_VM6v,"other map, same fix",fafb/male,0.5
+ORN_VM6v,"other map, same fix",fafb/male,0.5
+ORN_VM7v,repeat,fafb,0.8
+ORN_VM7v,"other side, same brain",fafb,0.6500000000000001
+ORN_VM7v,repeat,fafb,1.0
+ORN_VM7v,repeat,fafb,0.9499999999999998
+ORN_VM7v,"other side, same brain",fafb,0.85
+ORN_VM7v,"other fix, same brain",fafb removed/flipped,1.0
+ORN_VM7v,"other fix, same brain",fafb removed/tire_match,0.5999999999999999
+ORN_VM7v,"other fix, same brain",fafb flipped/tire_match,0.5999999999999999

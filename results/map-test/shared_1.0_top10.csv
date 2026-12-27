@@ -1,0 +1,101 @@
+type,what,where,shared
+BM_Hau,repeat,fafb,1.0
+BM_Hau,other side,fafb,0.7
+BM_Hau,repeat,male,0.9
+BM_Hau,other side,male,0.5999999999999999
+BM_Hau,other map,fafb/male,0.8
+BM_InOm,repeat,fafb,1.0
+BM_InOm,other side,fafb,1.0
+BM_InOm,repeat,male,1.0
+BM_InOm,other side,male,0.8
+BM_InOm,other map,fafb/male,0.7
+BM_MaPa,repeat,fafb,0.9
+BM_MaPa,other side,fafb,0.5999999999999999
+BM_MaPa,other map,fafb/male,0.4
+BM_Vt_PoOc,repeat,fafb,1.0
+BM_Vt_PoOc,other side,fafb,0.8
+BM_Vt_PoOc,repeat,male,1.0
+BM_Vt_PoOc,other side,male,0.7
+BM_Vt_PoOc,other map,fafb/male,0.5999999999999999
+ENS1,repeat,fafb,1.0
+ENS1,other side,fafb,0.9
+ENS1,repeat,banc,1.0
+ENS1,other side,banc,0.7
+ENS1,other map,fafb/banc,0.1
+LB1e,repeat,male,1.0
+LB1e,other side,male,0.9
+LB2a,repeat,fafb,1.0
+LB2a,other side,fafb,0.7
+LB3c,repeat,fafb,1.0
+LB3c,other side,fafb,0.8
+LB3c,repeat,male,0.9
+LB3c,other side,male,0.9
+LB3c,other map,fafb/male,0.74
+PhG1c,repeat,fafb,0.9
+PhG1c,other side,fafb,0.5999999999999999
+PhG1c,repeat,banc,1.0
+PhG1c,other side,banc,0.8
+PhG1c,repeat,male,1.0
+PhG1c,other side,male,0.8
+PhG1c,other map,fafb/banc,0.7
+PhG1c,other map,fafb/male,0.5
+PhG1c,other map,banc/male,0.4
+PhG4,repeat,fafb,1.0
+PhG4,other side,fafb,0.7
+PhG4,repeat,banc,1.0
+PhG4,other side,banc,1.0
+PhG4,other map,fafb/banc,0.8
+PhG8,repeat,fafb,1.0
+PhG8,other side,fafb,0.7
+PhG8,repeat,banc,1.0
+PhG8,other side,banc,0.8
+PhG8,repeat,male,0.5999999999999999
+PhG8,other side,male,0.6299999999999999
+PhG8,other map,fafb/banc,0.5
+PhG8,other map,fafb/male,0.5999999999999999
+PhG8,other map,banc/male,0.5999999999999999
+PhG9,repeat,fafb,1.0
+PhG9,other side,fafb,0.9
+PhG9,repeat,banc,1.0
+PhG9,other side,banc,0.7
+PhG9,repeat,male,0.9
+PhG9,other side,male,0.5999999999999999
+PhG9,other map,fafb/banc,0.4
+PhG9,other map,fafb/male,0.7
+PhG9,other map,banc/male,0.5
+TPMN2,repeat,fafb,1.0
+TPMN2,other side,fafb,0.8
+TPMN2,repeat,banc,0.9
+TPMN2,other side,banc,0.5999999999999999
+TPMN2,repeat,male,1.0
+TPMN2,other side,male,0.9
+TPMN2,other map,fafb/banc,0.5
+TPMN2,other map,fafb/male,0.9
+TPMN2,other map,banc/male,0.5
+aPhM1,repeat,fafb,0.9
+aPhM1,other side,fafb,0.9
+aPhM5,repeat,fafb,1.0
+aPhM5,repeat,banc,1.0
+aPhM5,other side,banc,0.5999999999999999
+aPhM5,other side,male,0.7
+aPhM5,other map,fafb/banc,0.1
+aPhM5,other map,fafb/male,0.29999999999999993
+aPhM5,other map,banc/male,0.1
+claw_tpGRN,repeat,fafb,1.0
+claw_tpGRN,other side,fafb,0.8
+claw_tpGRN,repeat,banc,1.0
+claw_tpGRN,other side,banc,0.4
+claw_tpGRN,repeat,male,1.0
+claw_tpGRN,other side,male,0.9
+claw_tpGRN,other map,fafb/banc,0.5999999999999999
+claw_tpGRN,other map,fafb/male,0.7
+claw_tpGRN,other map,banc/male,0.5
+dorsal_tpGRN,repeat,fafb,1.0
+dorsal_tpGRN,other side,fafb,0.7
+dorsal_tpGRN,repeat,banc,1.0
+dorsal_tpGRN,other side,banc,0.5999999999999999
+dorsal_tpGRN,repeat,male,1.0
+dorsal_tpGRN,other side,male,0.8
+dorsal_tpGRN,other map,fafb/banc,0.7
+dorsal_tpGRN,other map,fafb/male,0.8
+dorsal_tpGRN,other map,banc/male,0.7

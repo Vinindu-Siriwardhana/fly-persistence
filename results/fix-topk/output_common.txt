@@ -1,0 +1,42 @@
+fafb done
+banc done
+male done
+
+RUNS PER FIX: inputs with runaway / median active cells
+            run             active                
+map        banc fafb male     banc    fafb    male
+fix                                               
+flipped      15    0    0   5606.5    77.5    29.0
+none         28   28   28  13685.0  7574.5  5879.5
+removed      16    0    0   4618.0   102.0    34.5
+tire_match   28    0    0   6822.0   344.0    34.5
+tire_std     28    0    0   7136.0   344.0    35.0
+
+COUNTABLE inputs per map {'fafb': 27, 'banc': 0, 'male': 19} | in all three: 0 []
+
+PRIMARY removed vs matched tiring, top 20
+fafb n 27 within 0.98 0.97 between 0.92 excess 0.060 [0.016, 0.129] | spike ratio within 1.5x: 70% median ratio 1.29
+banc too few
+male n 19 within 0.99 0.98 between 0.98 excess 0.004 [-0.001, 0.011] | spike ratio within 1.5x: 100% median ratio 1.01
+
+ALL PAIRS, all countable inputs in each map: mean excess (n)
+                   pair   map  contained  jaccard  ratio                    all10                    all20                    all50               indirect20                 output10
+0    flipped|tire_match  fafb       0.99     0.53   1.63     0.14 [0.06,0.24] n28     0.17 [0.08,0.27] n27     0.17 [0.08,0.27] n23     0.22 [0.11,0.34] n27     0.11 [0.06,0.15] n10
+1    flipped|tire_match  male       1.00     0.92   1.14     0.05 [0.02,0.08] n25     0.06 [0.03,0.09] n19      0.07 [0.03,0.10] n8     0.08 [0.02,0.18] n14                       n2
+2      flipped|tire_std  fafb       0.99     0.53   1.63     0.14 [0.05,0.24] n28     0.17 [0.08,0.27] n27     0.16 [0.08,0.27] n23     0.22 [0.11,0.34] n27     0.11 [0.06,0.15] n10
+3      flipped|tire_std  male       1.00     0.85   1.35     0.05 [0.03,0.08] n25     0.06 [0.04,0.09] n19      0.08 [0.04,0.11] n8     0.08 [0.02,0.18] n14                       n2
+4       removed|flipped  banc       1.00     0.87   0.92     0.08 [0.03,0.14] n12     0.06 [0.03,0.11] n12      0.06 [0.02,0.12] n7     0.08 [0.03,0.14] n10     0.12 [-0.00,0.28] n3
+5       removed|flipped  fafb       1.00     0.90   0.91     0.08 [0.02,0.16] n28     0.11 [0.04,0.20] n27     0.12 [0.05,0.22] n23     0.13 [0.05,0.24] n27     0.09 [0.03,0.14] n10
+6       removed|flipped  male       1.00     0.93   0.96     0.05 [0.02,0.08] n25     0.06 [0.04,0.09] n19      0.07 [0.03,0.11] n8     0.08 [0.02,0.19] n14                       n2
+7    removed|tire_match  fafb       0.99     0.75   1.30     0.04 [0.00,0.11] n28     0.06 [0.02,0.13] n27     0.07 [0.02,0.14] n24     0.08 [0.02,0.17] n27     0.07 [0.00,0.18] n15
+8    removed|tire_match  male       1.00     1.00   1.01    0.00 [-0.00,0.01] n25    0.00 [-0.00,0.01] n19     0.00 [-0.00,0.01] n9    0.00 [-0.00,0.01] n15    -0.01 [-0.03,0.00] n3
+9      removed|tire_std  fafb       0.99     0.75   1.30     0.04 [0.00,0.11] n28     0.06 [0.02,0.13] n27     0.07 [0.02,0.14] n24     0.09 [0.02,0.17] n27     0.07 [0.00,0.18] n15
+10     removed|tire_std  male       1.00     0.98   1.12     0.02 [0.00,0.03] n25     0.01 [0.00,0.02] n19      0.01 [0.00,0.02] n9    0.01 [-0.00,0.02] n15    -0.00 [-0.00,0.00] n3
+11  tire_std|tire_match  fafb       1.00     1.00   1.00  -0.01 [-0.02,-0.01] n28  -0.01 [-0.02,-0.00] n28  -0.01 [-0.02,-0.01] n27  -0.02 [-0.03,-0.01] n28  -0.02 [-0.03,-0.01] n18
+12  tire_std|tire_match  male       1.00     0.97   0.91    0.01 [-0.00,0.02] n25    0.00 [-0.01,0.01] n19      0.01 [0.00,0.01] n9    0.01 [-0.00,0.02] n15    -0.00 [-0.01,0.00] n3
+
+CELL-TYPE LEVEL
+                     size  mean  median
+what                                   
+other fix, same map   120  0.90    1.00
+other map, same fix    20  0.52    0.55

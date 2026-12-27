@@ -1,0 +1,55 @@
+type,what,where,shared
+BM_Hau,repeat,male,1.0
+BM_InOm,repeat,fafb,1.0
+BM_InOm,other side,fafb,0.9
+BM_InOm,repeat,male,0.9499999999999998
+BM_InOm,other side,male,0.75
+BM_InOm,other map,fafb/male,0.52
+BM_Vt_PoOc,repeat,male,0.9499999999999998
+BM_Vt_PoOc,other side,male,0.5999999999999999
+ENS1,repeat,fafb,1.0
+ENS1,repeat,banc,1.0
+ENS1,other side,banc,0.8
+ENS1,other map,fafb/banc,0.35
+LB1e,repeat,male,1.0
+LB1e,other side,male,0.85
+LB2a,repeat,fafb,0.97
+LB2a,other side,fafb,0.85
+LB3c,repeat,fafb,0.9499999999999998
+LB3c,other side,fafb,0.8
+LB3c,repeat,male,1.0
+LB3c,other side,male,0.75
+LB3c,other map,fafb/male,0.6500000000000001
+PhG1c,repeat,fafb,0.9499999999999998
+PhG1c,other side,fafb,0.8
+PhG1c,repeat,banc,1.0
+PhG1c,other side,banc,0.8
+PhG1c,other map,fafb/banc,0.7
+PhG4,repeat,fafb,0.9499999999999998
+PhG4,other side,fafb,0.85
+PhG4,repeat,banc,1.0
+PhG4,other side,banc,0.8
+PhG4,other map,fafb/banc,0.5999999999999999
+PhG8,repeat,male,0.9
+PhG8,other side,male,0.9499999999999998
+PhG9,repeat,fafb,0.97
+PhG9,other side,fafb,0.6500000000000001
+PhG9,repeat,banc,0.85
+PhG9,other side,banc,0.7
+PhG9,repeat,male,0.9499999999999998
+PhG9,other side,male,0.75
+PhG9,other map,fafb/banc,0.25
+PhG9,other map,fafb/male,0.5999999999999999
+PhG9,other map,banc/male,0.4
+TPMN2,repeat,banc,0.9499999999999998
+TPMN2,other side,banc,0.75
+aPhM5,other side,male,0.6650000000000001
+aPhM5,other map,banc/male,0.1
+claw_tpGRN,repeat,fafb,0.9499999999999998
+claw_tpGRN,other side,fafb,0.75
+claw_tpGRN,repeat,banc,1.0
+claw_tpGRN,repeat,male,1.0
+claw_tpGRN,other side,male,0.85
+claw_tpGRN,other map,fafb/banc,0.5
+claw_tpGRN,other map,fafb/male,0.6500000000000001
+claw_tpGRN,other map,banc/male,0.5

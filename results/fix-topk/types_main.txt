@@ -1,0 +1,17 @@
+inputs with every comparison: 16
+repeat                   0.95 [0.93, 0.97]
+other fix, same brain    0.84 [0.77, 0.91]
+other side, same brain   0.70 [0.67, 0.74]
+other map, same fix      0.34 [0.27, 0.41]
+inputs where other map < other side: 16 of 16
+                                  size  mean
+what                   where                
+other map, same fix    banc/male    13  0.32
+                       fafb/banc    20  0.35
+                       fafb/male    38  0.35
+other side, same brain banc         16  0.61
+                       fafb         68  0.71
+                       male         31  0.76
+repeat                 banc         20  0.94
+                       fafb         72  0.95
+                       male         37  0.94

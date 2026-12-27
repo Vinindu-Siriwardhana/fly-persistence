@@ -1,0 +1,16 @@
+map,type,fix,active,total
+fafb,ORN_D,none,7562,420189.0
+fafb,ORN_D,removed,495,11407.0
+fafb,ORN_D,flipped,52,2139.0
+fafb,ORN_D,tire_0.5_500,522,14830.0
+fafb,ORN_D,tire_0.5_2000,527,13992.0
+fafb,ORN_D,tire_0.8_500,532,14444.0
+fafb,ORN_D,tire_0.8_2000,522,14326.0
+fafb,ORN_D,tire_0.95_500,523,14418.0
+fafb,ORN_D,tire_0.95_2000,507,13429.0
+fafb,ORN_DC1,removed,514,11058.0
+fafb,ORN_DC1,flipped,117,3808.0
+fafb,ORN_DC1,tire_0.5_500,563,14023.0
+fafb,ORN_DC1,tire_0.5_2000,355,7133.0
+fafb,ORN_DC1,tire_0.8_500,523,13077.0
+fafb,ORN_DC1,tire_0.8_2000,457,9328.0

@@ -1,0 +1,20 @@
+
+removed|tire_match: countable in all three maps 17
+  fafb n 17 within 0.97 / 0.96, between 0.93 | excess 0.039 [0.008, 0.089] | max input 0.39 | spike ratio median 1.05, within 1.5x 71%
+  banc n 17 within 0.99 / 0.96, between 0.97 | excess 0.002 [-0.001, 0.007] | max input 0.03 | spike ratio median 1.01, within 1.5x 100%
+  male n 17 within 0.97 / 0.96, between 0.96 | excess 0.003 [-0.002, 0.008] | max input 0.03 | spike ratio median 1.02, within 1.5x 88%
+
+removed|tire_std: countable in all three maps 17
+  fafb n 17 within 0.97 / 0.96, between 0.93 | excess 0.038 [0.006, 0.089] | max input 0.39 | spike ratio median 1.05, within 1.5x 71%
+  banc n 17 within 0.99 / 0.95, between 0.93 | excess 0.040 [0.020, 0.064] | max input 0.16 | spike ratio median 1.19, within 1.5x 88%
+  male n 17 within 0.97 / 0.77, between 0.62 | excess 0.248 [0.112, 0.398] | max input 0.88 | spike ratio median 5.21, within 1.5x 18%
+
+removed|flipped: countable in all three maps 15
+  fafb n 15 within 0.97 / 0.95, between 0.83 | excess 0.124 [0.028, 0.251] | max input 0.80 | spike ratio median 0.94, within 1.5x 80%
+  banc n 15 within 0.99 / 0.98, between 0.93 | excess 0.057 [0.009, 0.136] | max input 0.58 | spike ratio median 0.96, within 1.5x 93%
+  male n 15 within 0.97 / 0.97, between 0.89 | excess 0.084 [0.027, 0.168] | max input 0.59 | spike ratio median 0.90, within 1.5x 80%
+
+flipped|tire_match: countable in all three maps 15
+  fafb n 15 within 0.95 / 0.95, between 0.79 | excess 0.160 [0.054, 0.293] | max input 0.82 | spike ratio median 1.25, within 1.5x 60%
+  banc n 15 within 0.98 / 0.96, between 0.93 | excess 0.040 [0.013, 0.076] | max input 0.26 | spike ratio median 1.09, within 1.5x 93%
+  male n 15 within 0.97 / 0.95, between 0.88 | excess 0.081 [0.030, 0.154] | max input 0.52 | spike ratio median 1.13, within 1.5x 87%

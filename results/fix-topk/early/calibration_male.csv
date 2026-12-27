@@ -1,0 +1,15 @@
+map,type,fix,active,total
+male,ORN_D,none,5923,304254.0
+male,ORN_D,removed,25,1334.0
+male,ORN_D,flipped,21,1184.0
+male,ORN_D,tire_0.5_500,24,1430.0
+male,ORN_D,tire_0.5_2000,25,1369.0
+male,ORN_D,tire_0.8_500,26,1359.0
+male,ORN_D,tire_0.8_2000,26,1292.0
+male,ORN_D,tire_0.95_500,25,1333.0
+male,ORN_D,tire_0.95_2000,26,1316.0
+male,ORN_DC1,removed,34,1111.0
+male,ORN_DC1,flipped,28,965.0
+male,ORN_DC1,tire_0.5_500,33,1146.0
+male,ORN_DC1,tire_0.5_2000,33,1094.0
+male,ORN_DC1,tire_0.8_500,34,1127.0

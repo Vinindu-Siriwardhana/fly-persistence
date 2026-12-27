@@ -1,0 +1,15 @@
+{
+ "gain": 1.4,
+ "dose": "tire_0.5_500",
+ "ratio_median": 0.999468119399136,
+ "ratios": {
+  "ORN_D": 0.99,
+  "ORN_DC1": 1.12,
+  "ORN_DL2d": 0.96,
+  "ORN_DM1": 1.0,
+  "ORN_DM5": 10.5,
+  "ORN_VC1": 1.02,
+  "ORN_VM2": 5.23,
+  "ORN_VM7d": 1.12
+ }
+}

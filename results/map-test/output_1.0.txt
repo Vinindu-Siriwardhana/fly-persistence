@@ -1,0 +1,37 @@
+gain 1.0 runaway: ['banc/BM_Hau', 'banc/BM_InOm', 'banc/BM_Vt_PoOc', 'banc/LB2a', 'banc/LB3c']
+
+TOP 10: inputs 14 ['BM_Hau', 'BM_InOm', 'BM_MaPa', 'BM_Vt_PoOc', 'ENS1', 'LB3c', 'PhG1c', 'PhG4', 'PhG8', 'PhG9', 'TPMN2', 'aPhM5', 'claw_tpGRN', 'dorsal_tpGRN']
+  repeat      0.97 [0.95, 0.99]
+  other side  0.74 [0.70, 0.79]
+  other map   0.56 [0.45, 0.67]
+  side - map  0.18 [0.08, 0.29] | map lower in 12 of 14
+  new inputs only: 7 0.15 [0.02, 0.29]
+                      size  mean
+what       where                
+other map  banc/male     7  0.47
+           fafb/banc     9  0.49
+           fafb/male    12  0.64
+other side banc          9  0.69
+           fafb         15  0.77
+           male         12  0.77
+repeat     banc          9  0.99
+           fafb         16  0.98
+           male         11  0.94
+
+TOP 20: inputs 7 ['BM_InOm', 'ENS1', 'LB3c', 'PhG1c', 'PhG4', 'PhG9', 'claw_tpGRN']
+  repeat      0.97 [0.95, 0.99]
+  other side  0.79 [0.76, 0.81]
+  other map   0.54 [0.45, 0.62]
+  side - map  0.25 [0.17, 0.33] | map lower in 7 of 7
+  new inputs only: 3 0.21 [0.12, 0.28]
+                      size  mean
+what       where                
+other map  banc/male     3  0.33
+           fafb/banc     5  0.48
+           fafb/male     4  0.60
+other side banc          5  0.77
+           fafb          7  0.80
+           male          8  0.77
+repeat     banc          6  0.97
+           fafb          8  0.97
+           male          8  0.97

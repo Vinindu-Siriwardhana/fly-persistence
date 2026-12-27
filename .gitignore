@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+bin/*.exe
+external/
+data/raw/
+data/derived/*.bin
+data/derived/*_nodes.feather
+data/derived/pilot/*.bin
+data/derived/pilot/fafb_nodes.feather

@@ -1,0 +1,21 @@
+smell own inputs 13 
+         what      
+shared  other map     0.35
+        other side    0.68
+corr    other map    -0.03
+        other side    0.37 
+map lower than side in 13
+smell 1.0 inputs 7 
+         what      
+shared  other map     0.50
+        other side    0.64
+corr    other map     0.06
+        other side    0.17 
+map lower than side in 5
+taste 1.0 inputs 14 
+         what      
+shared  other map     0.57
+        other side    0.74
+corr    other map     0.11
+        other side    0.41 
+map lower than side in 12

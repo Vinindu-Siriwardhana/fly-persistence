@@ -1,0 +1,13 @@
+countable per map {'banc': 19, 'fafb': 28, 'male': 25} | all three 17
+primary inputs:
+       within  between  excess   corr
+map                                 
+banc   0.978    0.976   0.001  0.988
+fafb   0.951    0.925   0.026  0.876
+male   0.976    0.968   0.009  0.938
+all countable per map:
+       within  between  excess   corr
+map                                 
+banc   0.978    0.977   0.001  0.989
+fafb   0.946    0.924   0.022  0.850
+male   0.955    0.911   0.044  0.849

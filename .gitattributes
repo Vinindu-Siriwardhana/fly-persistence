@@ -1,0 +1,2 @@
+# keep files byte for byte, so the rule-file fingerprints stay valid
+* -text

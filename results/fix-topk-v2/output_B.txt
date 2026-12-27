@@ -1,0 +1,66 @@
+{'fafb': {'gain': 0.7, 'dose': 'tire_0.8_2000', 'ratio': 1.0211581291759464}, 'banc': {'gain': 0.6, 'dose': 'tire_0.8_500', 'ratio': 1.087837837837838}, 'male': {'gain': 1.2, 'dose': 'tire_0.95_2000', 'ratio': 1.0130161193000602}}
+
+INPUTS IN RUNAWAY of 28 / median active cells
+             run           active             maxtotal                  
+map        banc fafb male   banc  fafb  male     banc     fafb     male
+fix                                                                    
+flipped       0    0    4   16.0  30.0  62.0   6920.0  10427.0  44984.0
+removed       0    0    5   18.0  38.0  56.0   8544.0  12653.0  72196.0
+tire_match    0    0    5   18.0  38.0  56.0   8719.0  12620.0  75024.0
+tire_std      1    0    5   24.0  38.0  56.0   8498.0  12780.0  76254.0
+
+PRIMARY countable {'banc': 13, 'fafb': 19, 'male': 18} all three 8
+removed|flipped fafb | all countable n 19 excess 0.093 [0.017, 0.197] max 0.75 | common n 8 0.206 [0.041, 0.409] within 0.97/1.00 between 0.78 | ratio med 0.79 in1.5x 62% | top10 n 27 0.062 [0.009, 0.135]
+removed|tire_std fafb | all countable n 19 excess 0.003 [-0.004, 0.011] max 0.05 | common n 8 0.003 [-0.006, 0.012] within 0.97/0.97 between 0.97 | ratio med 1.08 in1.5x 100% | top10 n 27 0.013 [0.002, 0.028]
+removed|tire_match fafb | all countable n 19 excess -0.003 [-0.007, -0.001] max 0.00 | common n 8 -0.008 [-0.014, -0.002] within 0.97/0.97 between 0.98 | ratio med 1.01 in1.5x 100% | top10 n 27 0.000 [-0.007, 0.009]
+flipped|tire_std fafb | all countable n 19 excess 0.101 [0.021, 0.213] max 0.80 | common n 8 0.219 [0.041, 0.434] within 1.00/0.97 between 0.77 | ratio med 1.56 in1.5x 50% | top10 n 27 0.081 [0.026, 0.155]
+flipped|tire_match fafb | all countable n 19 excess 0.095 [0.018, 0.197] max 0.72 | common n 8 0.206 [0.041, 0.403] within 1.00/0.97 between 0.78 | ratio med 1.34 in1.5x 50% | top10 n 27 0.062 [0.009, 0.136]
+tire_std|tire_match fafb | all countable n 19 excess 0.003 [-0.002, 0.009] max 0.05 | common n 8 -0.000 [-0.006, 0.008] within 0.97/0.97 between 0.97 | ratio med 0.94 in1.5x 100% | top10 n 27 0.011 [-0.002, 0.030]
+removed|flipped banc | all countable n 13 excess 0.049 [0.017, 0.087] max 0.22 | common n 8 0.033 [0.005, 0.066] within 0.98/0.94 between 0.93 | ratio med 0.93 in1.5x 100% | top10 n 20 0.017 [-0.002, 0.042]
+removed|tire_std banc | all countable n 13 excess 0.019 [0.006, 0.037] max 0.10 | common n 8 0.031 [0.009, 0.056] within 0.98/0.99 between 0.95 | ratio med 1.11 in1.5x 75% | top10 n 20 0.010 [0.000, 0.025]
+removed|tire_match banc | all countable n 13 excess 0.005 [-0.002, 0.014] max 0.05 | common n 8 0.009 [-0.000, 0.022] within 0.98/0.98 between 0.97 | ratio med 1.03 in1.5x 100% | top10 n 20 0.010 [0.000, 0.025]
+flipped|tire_std banc | all countable n 13 excess 0.063 [0.031, 0.101] max 0.25 | common n 8 0.052 [0.028, 0.077] within 0.94/0.99 between 0.91 | ratio med 1.40 in1.5x 75% | top10 n 20 0.030 [0.010, 0.055]
+flipped|tire_match banc | all countable n 13 excess 0.055 [0.025, 0.093] max 0.25 | common n 8 0.039 [0.019, 0.058] within 0.94/0.98 between 0.92 | ratio med 1.29 in1.5x 88% | top10 n 20 0.030 [0.010, 0.055]
+tire_std|tire_match banc | all countable n 13 excess 0.005 [-0.002, 0.014] max 0.05 | common n 8 0.008 [-0.003, 0.022] within 0.99/0.98 between 0.98 | ratio med 0.94 in1.5x 100% | top10 n 20 0.005 [0.000, 0.015]
+removed|flipped male | all countable n 18 excess 0.066 [0.021, 0.131] max 0.52 | common n 8 0.098 [0.020, 0.227] within 0.98/0.97 between 0.88 | ratio med 0.85 in1.5x 88% | top10 n 23 0.034 [0.009, 0.062]
+removed|tire_std male | all countable n 18 excess 0.012 [0.001, 0.027] max 0.10 | common n 8 0.008 [0.000, 0.019] within 0.98/0.98 between 0.97 | ratio med 1.03 in1.5x 100% | top10 n 23 0.004 [-0.002, 0.014]
+removed|tire_match male | all countable n 18 excess 0.003 [-0.004, 0.011] max 0.05 | common n 8 0.002 [-0.005, 0.009] within 0.98/0.98 between 0.98 | ratio med 1.01 in1.5x 100% | top10 n 23 -0.002 [-0.013, 0.007]
+flipped|tire_std male | all countable n 18 excess 0.078 [0.030, 0.146] max 0.55 | common n 8 0.108 [0.022, 0.242] within 0.97/0.98 between 0.87 | ratio med 1.20 in1.5x 75% | top10 n 23 0.036 [0.013, 0.063]
+flipped|tire_match male | all countable n 18 excess 0.072 [0.026, 0.140] max 0.55 | common n 8 0.103 [0.022, 0.237] within 0.97/0.98 between 0.88 | ratio med 1.17 in1.5x 88% | top10 n 23 0.041 [0.017, 0.070]
+tire_std|tire_match male | all countable n 20 excess -0.001 [-0.009, 0.007] max 0.05 | common n 8 0.003 [-0.006, 0.017] within 0.98/0.98 between 0.97 | ratio med 0.98 in1.5x 100% | top10 n 23 0.010 [-0.001, 0.024]
+
+MAPS smell top 20, paired, inputs 3
+   repeat 0.975 [0.967, 0.980]
+   fix 0.961 [0.939, 0.983]
+   side 0.744 [0.711, 0.770]
+   map 0.621 [0.567, 0.667]
+   side - map 0.123 [0.083, 0.144] map lower 3 of 3
+   fix - map 0.340 [0.317, 0.372] map lower 3 of 3
+   {'banc/male': {'size': 4.0, 'mean': 0.51}, 'fafb/banc': {'size': 6.0, 'mean': 0.59}, 'fafb/male': {'size': 7.0, 'mean': 0.66}}
+
+MAPS smell top 10, paired, inputs 11
+   repeat 0.987 [0.976, 0.995]
+   fix 0.887 [0.798, 0.948]
+   side 0.751 [0.696, 0.801]
+   map 0.591 [0.505, 0.670]
+   side - map 0.160 [0.105, 0.222] map lower 11 of 11
+   fix - map 0.296 [0.172, 0.396] map lower 10 of 11
+   {'banc/male': {'size': 8.0, 'mean': 0.49}, 'fafb/banc': {'size': 14.0, 'mean': 0.58}, 'fafb/male': {'size': 18.0, 'mean': 0.64}}
+
+taste/touch runaway ['banc/BM_Hau', 'banc/BM_InOm', 'banc/BM_Vt_PoOc', 'banc/LB3c', 'banc/PhG1c', 'banc/aPhM5', 'male/BM_InOm', 'male/LB1e', 'male/PhG8', 'male/aPhM5']
+
+MAPS taste top 10, paired, inputs 11
+   repeat 0.980 [0.958, 1.000]
+   side 0.759 [0.721, 0.797]
+   map 0.570 [0.439, 0.679]
+   side - map 0.189 [0.062, 0.336] map lower 9 of 11
+   not in pilot 5 0.087 [-0.033, 0.183]
+   {'banc/male': {'size': 4.0, 'mean': 0.52}, 'fafb/banc': {'size': 8.0, 'mean': 0.49}, 'fafb/male': {'size': 7.0, 'mean': 0.74}}
+
+MAPS taste top 20, paired, inputs 5
+   repeat 0.967 [0.947, 0.985]
+   side 0.800 [0.745, 0.845]
+   map 0.577 [0.483, 0.670]
+   side - map 0.223 [0.135, 0.333] map lower 5 of 5
+   not in pilot 3 0.189 [0.125, 0.267]
+   {'banc/male': {'size': 1.0, 'mean': 0.4}, 'fafb/banc': {'size': 3.0, 'mean': 0.45}, 'fafb/male': {'size': 3.0, 'mean': 0.67}}
