@@ -16,7 +16,8 @@ python scripts/v2_quiet.py report     # 17 inputs: all trials 0.178, quiet trial
 python scripts/quiet_paired.py        # paired drop 0.157 [0.053, 0.274]
 python scripts/quiet_verify.py        # second implementation
 python scripts/fig_quiet.py           # Fig 1
-python scripts/figures.py             # Figs 2 to 4
+python scripts/fig_timecourse.py      # Fig 2
+python scripts/figures.py             # Figs 3 to 5
 ```
 
 These read the saved spike counts of each trial in `data/derived/topk/v2/`.
@@ -60,8 +61,9 @@ Finished runs are skipped, so move `data/derived/topk/v2` aside to repeat them. 
 |---|---|
 | `v2.py cal MAP` | Choose gain and depression strength (`fafb`, `banc` or `male`) |
 | `v2.py test MAP`, `v2.py taste MAP` | Main runs |
-| `v2_common.py MAP` | Runaway counts at equal mean input (Fig 3) |
+| `v2_common.py MAP` | Runaway counts at equal mean input (Fig 4) |
 | `v2_duration.py 0` (1, 2) | Runs with 2 s without input |
+| `v2_timecourse.py run 0` (1, 2), then `check` | The same trials again, saved over time (Fig 2) |
 | `topk_*.py`, `map_test.py`, `maps_verify.py` | First analysis, with the firing-rate cutoff. Superseded, kept for the record |
 | `match_types.py` | How the cell-type list was made |
 | `replay_check.py` | Replay of the original authors' stored spikes. Needs their full repository and a v630 network made with `export_net.py` |
