@@ -54,3 +54,4 @@ A second version of the analysis with fixed tie-breaking and a different way of 
 - With 2 s of no input, all 21 trials in the high state (of 30) were still in it at the end. Not pre-specified.
 - Detecting runaway by persistence is not new: the GitHub project dnz-c/flybrain already does it. The paper cites it.
 - Paired drop across the 17 inputs: 0.157 [0.053, 0.274]. It is uneven: median 0.008, and 0.033 without the four largest (VM7v, VM3, VA4, DL5).
+- Other list sizes and persistence limits (added afterwards): results/fix-topk-v2/sensitivity.csv. The paired drop is above zero for k = 5 to 50 and for limits of 500 to 50,000; k = 100 leaves 6 inputs and is inconclusive.

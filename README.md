@@ -1,10 +1,10 @@
-# Activity that outlasts its input in whole-brain fly simulations
+# Persistent activity in connectome-based spiking models of the Drosophila brain
 
-Code and saved simulation results for the paper "Activity that outlasts its input can distort comparisons between whole-brain fly simulations" (Vinindu Siriwardhana, 2026).
+Code and saved simulation results for the paper "Persistent activity can confound comparisons of connectome-based spiking models of the Drosophila brain" (Vinindu Siriwardhana, 2026).
 
 The main finding: in one connectome-based model of the fly brain, a firing-rate cutoff missed a self-sustaining state. Comparing two model variants without checking for it made them look far more different than they were among trials that went quiet.
 
-Claude (Anthropic) wrote this code under the author's direction. See the paper for how it was checked.
+Claude (Anthropic) wrote this code under the author's direction. Checks are in `results/audit/`, `scripts/quiet_verify.py` and `scripts/equation_check.py`.
 
 ## Quick start: the main result, no downloads
 
@@ -15,6 +15,7 @@ pip install -r requirements.txt
 python scripts/v2_quiet.py report     # 17 inputs: all trials 0.178, quiet trials 0.021
 python scripts/quiet_paired.py        # paired drop 0.157 [0.053, 0.274]
 python scripts/quiet_verify.py        # second implementation
+python scripts/quiet_sensitivity.py   # other list sizes (Table 1) and limits, about 3 minutes
 python scripts/fig_quiet.py           # Fig 1
 python scripts/fig_timecourse.py      # Fig 2
 python scripts/figures.py             # Figs 3 to 5
@@ -65,12 +66,13 @@ Finished runs are skipped, so move `data/derived/topk/v2` aside to repeat them. 
 | `v2_duration.py 0` (1, 2) | Runs with 2 s without input |
 | `v2_timecourse.py run 0` (1, 2), then `check` | The same trials again, saved over time (Fig 2) |
 | `topk_*.py`, `map_test.py`, `maps_verify.py` | First analysis, with the firing-rate cutoff. Superseded, kept for the record |
+| `equation_check.py` | Solves the paper's equations 1 to 3 directly and compares every spike with the simulator (needs only `lif.exe`) |
 | `match_types.py` | How the cell-type list was made |
 | `replay_check.py` | Replay of the original authors' stored spikes. Needs their full repository and a v630 network made with `export_net.py` |
 
 ## What is where
 
-- `results/fix-topk-v2/`: the results in the paper, and `design.md`, the rules written before each set of runs. The 2 s test and the paired interval were not pre-specified.
+- `results/fix-topk-v2/`: the results in the paper, and `design.md`, the rules written before each set of runs. The 2 s test, the paired interval and the sensitivity tests were not pre-specified.
 - `results/fix-topk/`, `results/map-test/`: the first analysis. Its runaway rule missed the persistent state. Do not reuse its conclusions.
 - `results/audit/`: scripts written by a separate AI agent to check the work. Some need files not included here.
 
